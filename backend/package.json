@@ -1,0 +1,12 @@
+{
+  "name": "betaboard-backend",
+  "version": "0.1.0",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node --watch server.js"
+  },
+  "dependencies": {
+    "ali-oss": "^6.23.0"
+  }
+}

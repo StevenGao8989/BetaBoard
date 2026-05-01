@@ -1,0 +1,11 @@
+{
+  "name": "betaboard-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "backend": "npm --prefix backend start",
+    "ios": "npm --prefix betaboard-demo run ios",
+    "web": "npm --prefix betaboard-demo run web",
+    "start": "npm --prefix betaboard-demo start"
+  }
+}
